@@ -1,0 +1,44 @@
+[
+  {
+    "origin": "barcelona",
+    "destination": "madrid",
+    "road_distance_km": 620,
+    "air_distance_km": 505
+  },
+  {
+    "origin": "barcelona",
+    "destination": "paris",
+    "road_distance_km": 1035,
+    "air_distance_km": 830
+  },
+  {
+    "origin": "barcelona",
+    "destination": "rome",
+    "road_distance_km": 1360,
+    "air_distance_km": 860
+  },
+  {
+    "origin": "barcelona",
+    "destination": "istanbul",
+    "road_distance_km": 2900,
+    "air_distance_km": 2230
+  },
+  {
+    "origin": "paris",
+    "destination": "rome",
+    "road_distance_km": 1420,
+    "air_distance_km": 1105
+  },
+  {
+    "origin": "madrid",
+    "destination": "paris",
+    "road_distance_km": 1270,
+    "air_distance_km": 1050
+  },
+  {
+    "origin": "rome",
+    "destination": "istanbul",
+    "road_distance_km": 2250,
+    "air_distance_km": 1375
+  }
+]

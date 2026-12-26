@@ -1,0 +1,27 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	planner(planner)
+	executor(executor)
+	replanner(replanner)
+	finalize(finalize)
+	human_approval(human_approval<hr/><small><em>__interrupt = before</em></small>)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> planner;
+	executor -. &nbsp;end&nbsp; .-> __end__;
+	executor -.-> human_approval;
+	executor -.-> replanner;
+	planner -. &nbsp;end&nbsp; .-> __end__;
+	planner -.-> executor;
+	replanner -. &nbsp;end&nbsp; .-> __end__;
+	replanner -.-> executor;
+	replanner -.-> finalize;
+	finalize --> __end__;
+	human_approval --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

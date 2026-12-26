@@ -1,0 +1,14 @@
+{
+  "base_currency": "USD",
+  "source": "mock_exchange_rates",
+  "rates": {
+    "USD": 1.0,
+    "EUR": 0.92,
+    "UAH": 42.0,
+    "GBP": 0.79,
+    "TRY": 40.0,
+    "PLN": 4.0,
+    "CHF": 0.88,
+    "JPY": 150.0
+  }
+}

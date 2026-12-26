@@ -1,0 +1,54 @@
+{
+  "barcelona": {
+    "2027-06-15": {
+      "temperature_c": 26,
+      "condition": "sunny",
+      "humidity_percent": 60,
+      "precipitation_probability": 5
+    },
+    "2027-06-16": {
+      "temperature_c": 24,
+      "condition": "partly_cloudy",
+      "humidity_percent": 65,
+      "precipitation_probability": 20
+    },
+    "2027-06-17": {
+      "temperature_c": 22,
+      "condition": "rainy",
+      "humidity_percent": 80,
+      "precipitation_probability": 85
+    }
+  },
+  "madrid": {
+    "2027-06-15": {
+      "temperature_c": 30,
+      "condition": "sunny",
+      "humidity_percent": 35,
+      "precipitation_probability": 5
+    }
+  },
+  "paris": {
+    "2027-06-15": {
+      "temperature_c": 21,
+      "condition": "cloudy",
+      "humidity_percent": 70,
+      "precipitation_probability": 40
+    }
+  },
+  "rome": {
+    "2027-06-15": {
+      "temperature_c": 28,
+      "condition": "sunny",
+      "humidity_percent": 50,
+      "precipitation_probability": 10
+    }
+  },
+  "istanbul": {
+    "2027-06-15": {
+      "temperature_c": 25,
+      "condition": "partly_cloudy",
+      "humidity_percent": 65,
+      "precipitation_probability": 20
+    }
+  }
+}

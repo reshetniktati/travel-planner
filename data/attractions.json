@@ -1,0 +1,140 @@
+{
+  "barcelona": [
+    {
+      "name": "Sagrada Familia",
+      "category": "architecture",
+      "price": 26,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": true
+    },
+    {
+      "name": "Park Guell",
+      "category": "nature",
+      "price": 18,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": false
+    },
+    {
+      "name": "Casa Batllo",
+      "category": "architecture",
+      "price": 35,
+      "currency": "EUR",
+      "duration_hours": 1.5,
+      "indoor": true
+    },
+    {
+      "name": "Picasso Museum",
+      "category": "museum",
+      "price": 14,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": true
+    },
+    {
+      "name": "Gothic Quarter",
+      "category": "history",
+      "price": 0,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": false
+    },
+    {
+      "name": "Barceloneta Beach",
+      "category": "nature",
+      "price": 0,
+      "currency": "EUR",
+      "duration_hours": 3,
+      "indoor": false
+    },
+    {
+      "name": "Barcelona Aquarium",
+      "category": "entertainment",
+      "price": 28,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": true
+    },
+    {
+      "name": "National Art Museum of Catalonia",
+      "category": "museum",
+      "price": 12,
+      "currency": "EUR",
+      "duration_hours": 2.5,
+      "indoor": true
+    }
+  ],
+  "madrid": [
+    {
+      "name": "Prado Museum",
+      "category": "museum",
+      "price": 15,
+      "currency": "EUR",
+      "duration_hours": 3,
+      "indoor": true
+    },
+    {
+      "name": "Retiro Park",
+      "category": "nature",
+      "price": 0,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": false
+    }
+  ],
+  "paris": [
+    {
+      "name": "Louvre Museum",
+      "category": "museum",
+      "price": 22,
+      "currency": "EUR",
+      "duration_hours": 4,
+      "indoor": true
+    },
+    {
+      "name": "Eiffel Tower",
+      "category": "architecture",
+      "price": 30,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": false
+    }
+  ],
+  "rome": [
+    {
+      "name": "Colosseum",
+      "category": "history",
+      "price": 18,
+      "currency": "EUR",
+      "duration_hours": 2,
+      "indoor": false
+    },
+    {
+      "name": "Pantheon",
+      "category": "architecture",
+      "price": 5,
+      "currency": "EUR",
+      "duration_hours": 1,
+      "indoor": true
+    }
+  ],
+  "istanbul": [
+    {
+      "name": "Hagia Sophia",
+      "category": "architecture",
+      "price": 1100,
+      "currency": "TRY",
+      "duration_hours": 2,
+      "indoor": true
+    },
+    {
+      "name": "Topkapi Palace",
+      "category": "history",
+      "price": 2000,
+      "currency": "TRY",
+      "duration_hours": 3,
+      "indoor": false
+    }
+  ]
+}
